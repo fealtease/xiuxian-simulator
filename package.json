@@ -1,0 +1,87 @@
+{
+  "name": "xiuxian-simulator",
+  "version": "1.0.0",
+  "description": "AI修真世界模拟器 - 修仙小说生成游戏",
+  "author": "Matrix Agent",
+  "main": "electron/main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server/index.js",
+    "electron": "electron .",
+    "electron:dev": "NODE_ENV=development electron .",
+    "dist": "vite build && electron-builder --win --x64",
+    "dist:dir": "vite build && electron-builder --win --x64 --dir"
+  },
+  "build": {
+    "appId": "com.xiuxian.simulator",
+    "productName": "修真世界模拟器",
+    "directories": {
+      "output": "release"
+    },
+    "electronDownload": {
+      "cache": "D:/桌面/ai修仙模拟器/node_modules/electron/dist"
+    },
+    "electronVersion": "29.4.6",
+    "asar": false,
+    "files": [
+      "dist/**/*",
+      "server/**/*",
+      "electron/**/*",
+      "data/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "修真世界模拟器"
+    },
+    "extraResources": [
+      {
+        "from": "server/",
+        "to": "server/",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "data/",
+        "to": "data/",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ]
+  },
+  "dependencies": {
+    "axios": "^1.6.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.3",
+    "openai": "^4.28.0",
+    "vue": "^3.4.21"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "asar": "^3.2.0",
+    "electron": "^42.3.3",
+    "electron-builder": "^26.8.1",
+    "vite": "^5.1.4"
+  }
+}
