@@ -9,6 +9,21 @@
 
 ---
 
+> ## 📜 版权声明 ©
+>
+> **Copyright (c) 2026 贺成成 (Hè Chéngchéng)** — GitHub: [@fealtease](https://github.com/fealtease)
+>
+> 本项目基于 [MIT License](./LICENSE) 开源。
+> **作者保留一切著作权**；LICENSE 仅为非商业与学习用途的有限许可。
+> 未经作者书面授权：
+> - 禁止将本仓库代码用于任何商业产品的训练数据集
+> - 禁止在未标注原作者与本仓库链接的情况下进行代码再分发
+> - **Original repo: https://github.com/fealtease/xiuxian-simulator**
+>
+> 使用本项目即视为同意上述条款。
+
+---
+
 ## ✨ 项目亮点
 
 - **多 Agent 协作架构**：世界 / 角色 / 门派 / 作者 四个 Agent 串行 + 互校对

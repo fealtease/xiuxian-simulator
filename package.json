@@ -2,7 +2,10 @@
   "name": "xiuxian-simulator",
   "version": "1.0.0",
   "description": "AI修真世界模拟器 - 修仙小说生成游戏",
-  "author": "Matrix Agent",
+  "author": "贺成成 (Hè Chéngchéng) <https://github.com/fealtease>",
+  "copyright": "Copyright (c) 2026 贺成成 (Hè Chéngchéng)",
+  "license": "MIT",
+  "homepage": "https://github.com/fealtease/xiuxian-simulator#readme",
   "main": "electron/main.js",
   "type": "module",
   "scripts": {
